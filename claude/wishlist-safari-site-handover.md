@@ -1,7 +1,7 @@
 # Wishlist Safari site handover
 
 Source of truth for the scheduled site manager. Keep current.
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 ## Site
 - Live at https://wishlistsafari.com, hosted on Netlify, static HTML, deployed from `main`.
@@ -69,3 +69,4 @@ Last updated: 2026-12-02
 - 2026-11-30: still blocked (curl 000 on all four URLs). Netlify get-projects returns empty, so forms cannot be read. Repo checks fine: 26 HTML files, all three forms keep form-name and honeypot. No open change requests.
 - 2026-12-01: still blocked (curl 000 on all four URLs). Netlify get-projects returns empty, so forms cannot be read. Repo checks fine: 26 HTML files, both forms keep form-name and honeypot. No open change requests.
 - 2026-12-02: still blocked (curl 000 on all four URLs). Netlify get-projects returns empty, so forms cannot be read. Repo checks fine: 26 HTML files, all three forms keep form-name and honeypot. No open change requests.
+- 2026-12-04: still blocked (curl 000 on all four URLs, proxy 403). Netlify get-projects returns empty, so forms cannot be read and no weekly tally is possible. Repo checks fine: 26 HTML files, no script errors on the four checked pages, all three forms keep form-name and honeypot. No open change requests.
